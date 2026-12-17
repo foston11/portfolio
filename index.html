@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0e0d">
+<title>Digital Playground</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <a class="mark" href="#home" aria-label="Digital Playground, back to top">dp<span>/</span></a>
+  <div class="scrollbar" aria-hidden="true"><i></i></div>
+</header>
+
+<main id="main">
+
+<!-- HOME -->
+<section id="home" class="hero">
+  <canvas id="lattice" aria-label="A field of dots that ripples away from your pointer"></canvas>
+  <h1 class="hero-title" aria-label="Digital Playground">
+    <span class="row" data-split>Digital</span>
+    <span class="row row-2" data-split>Playground</span>
+  </h1>
+  <div class="hero-foot">
+        <a class="hero-cta" href="#playground"><span>Start playing</span></a>
+  </div>
+</section>
+
+<!-- PLAYGROUND -->
+<section id="playground" class="pg">
+  <div class="sec-head">
+    <h2>Playground</h2>
+  </div>
+
+  <article class="exp exp-sand">
+    <canvas id="sand" aria-label="A word drawn by particles that scatter from your pointer"></canvas>
+  </article>
+
+  <article class="exp exp-drift">
+    <canvas id="drift" aria-label="Generative flow field of particle trails. Click to reseed."></canvas>
+    <div class="exp-txt">
+      <h3>Drift</h3>
+      <p>3,000 particles following a seeded vector field. Your pointer adds a vortex. Click for a new seed.</p>
+      
+    </div>
+  </article>
+
+  <article class="exp exp-warp">
+    <div class="exp-txt">
+      <h3>Contour warp</h3>
+    </div>
+    <canvas id="warp" aria-label="Procedural shader of warped noise rendered as contour lines"></canvas>
+  </article>
+</section>
+
+<!-- MOTION LAB -->
+<section id="motion" class="ml">
+<div class="scrub" id="scrub">
+    <div class="scrub-inner">
+      <p class="scrub-line" aria-label="Scroll is just a slow drag.">Scroll is just a slow drag.</p>
+      <div class="scrub-meter" aria-hidden="true"><i></i></div>
+    </div>
+  </div>
+
+</section>
+
+<footer class="sig" aria-label="Made by SHUXRAT"><span aria-hidden="true">SHUXRAT</span></footer>
+</main>
+
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
